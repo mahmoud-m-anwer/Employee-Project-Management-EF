@@ -41,7 +41,7 @@ erDiagram
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/mahmoud20040/Employee-Project-Management-EF.git
+   git clone https://github.com/mahmoud-m-anwer/Employee-Project-Management-EF.git
    cd Employee-Project-Management-EF/Project
    ```
 
