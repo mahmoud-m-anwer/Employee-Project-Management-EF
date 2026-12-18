@@ -1,5 +1,9 @@
 # Employee & Project Management System (EF Core)
 
+<p align="center">
+  <img src="docs/console-demo.jpg" alt="Employee Project Management Console Output" width="760" />
+</p>
+
 A clean **C# (.NET 10)** console application built with **Entity Framework Core** and **SQLite** to demonstrate Code-First database design, migrations, and relational CRUD operations.
 
 Built during the **ITI — Web Development using .NET (144 hrs)** track.
